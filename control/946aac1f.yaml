@@ -5,3 +5,4 @@ commands:
   - {"seq": 3, "cmd": "setenv FAST_START=1", "reason": "preparation node without a GPU: skip the vLLM tier probe and verify (runbook v3.12 / v3.13b)", "utc": "2026-12-03T16:06:21Z"}
   - {"seq": 4, "cmd": "setup 2", "reason": "preparation node: rerun the install step with FAST_START (venv and base models are already on the campaign disk)", "utc": "2026-12-03T16:07:02Z"}
   - {"seq": 5, "cmd": "setup 4", "reason": "preparation node: the remaining base models of the manifest (no GPU: flash-attn is left to the GPU machine)", "utc": "2026-12-03T16:16:53Z"}
+  - {"seq": 6, "cmd": "store", "reason": "preparation node: write the environment pack into the long-term store on the campaign disk", "utc": "2026-12-03T16:26:43Z"}
