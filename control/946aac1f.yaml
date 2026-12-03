@@ -6,3 +6,4 @@ commands:
   - {"seq": 4, "cmd": "setup 2", "reason": "preparation node: rerun the install step with FAST_START (venv and base models are already on the campaign disk)", "utc": "2026-12-03T16:07:02Z"}
   - {"seq": 5, "cmd": "setup 4", "reason": "preparation node: the remaining base models of the manifest (no GPU: flash-attn is left to the GPU machine)", "utc": "2026-12-03T16:16:53Z"}
   - {"seq": 6, "cmd": "store", "reason": "preparation node: write the environment pack into the long-term store on the campaign disk", "utc": "2026-12-03T16:26:43Z"}
+  - {"seq": 7, "cmd": "store", "reason": "preparation node: write the environment pack into the long-term store (OPD_STORE set in node.env)", "utc": "2026-12-03T16:28:17Z"}
