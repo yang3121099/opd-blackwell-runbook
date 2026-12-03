@@ -2,3 +2,4 @@ node: 946aac1f
 commands:
   - {"seq": 1, "cmd": "env-probe", "reason": "B200 preparation node on the me-west1 campaign disk: first probe", "utc": "2026-12-03T15:49:17Z"}
   - {"seq": 2, "cmd": "setup 2", "reason": "B200 preparation node: install the environment and base models on the campaign disk (no dispatch)", "utc": "2026-12-03T15:50:39Z"}
+  - {"seq": 3, "cmd": "setenv FAST_START=1", "reason": "preparation node without a GPU: skip the vLLM tier probe and verify (runbook v3.12 / v3.13b)", "utc": "2026-12-03T16:06:21Z"}
